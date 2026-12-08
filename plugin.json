@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "media-offload",
+  "displayName": "Media Offload",
+  "version": "1.0.0",
+  "description": "Offloads image, video, audio, and PDF inspection to short-lived subagents to prevent upload bandwidth snowballing in long chats.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use media-worker to visually inspect these images for style and layout consistency",
+    "Use media-worker to check this video's metadata, audio tracks, and 480px keyframes",
+    "Use media-worker to generate a cover image, verify quality, and save it to the project"
+  ],
+  "author": {
+    "name": "nels.ai",
+    "url": "https://github.com/nels-ai-source"
+  },
+  "homepage": "https://github.com/nels-ai-source/antigravity-plugin-media-offload",
+  "repository": "https://github.com/nels-ai-source/antigravity-plugin-media-offload",
+  "license": "MIT",
+  "keywords": [
+    "media",
+    "bandwidth",
+    "subagent",
+    "image",
+    "video",
+    "ffmpeg",
+    "qa"
+  ]
+}
